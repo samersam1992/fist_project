@@ -1,0 +1,8 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+D:/adrv/hdl/library/custom_dds_4ch/rtl/adc_tap.sv,1794649722,systemVerilog,,,,adc_tap,,,,,,,,
+D:/adrv/hdl/library/custom_dds_4ch/rtl/axi_lite_regs.sv,1794649661,systemVerilog,,D:/adrv/hdl/library/custom_dds_4ch/rtl/adc_tap.sv,,axi_lite_regs,,,,,,,,
+D:/adrv/hdl/library/custom_dds_4ch/rtl/custom_dds_4ch.sv,1794827738,systemVerilog,,D:/adrv/hdl/library/custom_dds_4ch/rtl/custom_dds_core.sv,,cdc_bit;cdc_pulse;custom_dds_4ch,,,,,,,,
+D:/adrv/hdl/library/custom_dds_4ch/rtl/custom_dds_core.sv,1794827622,systemVerilog,,D:/adrv/hdl/library/custom_dds_4ch/rtl/axi_lite_regs.sv,,custom_dds_core,,,,,,,,
