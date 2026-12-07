@@ -1,4 +1,6 @@
-/hdl/projects/adrv9001_dual/zcu102/.Xil/*
+/py file/*
+!.gitkeep
+ 
 /hdl/projects/adrv9001_dual/zcu102/.Xil/adrv9001_dual_zcu102.cache/*
 /hdl/projects/adrv9001_dual/zcu102/.Xil/adrv9001_dual_zcu102.gen/*
 /hdl/projects/adrv9001_dual/zcu102/.Xil/adrv9001_dual_zcu102.hw/*
